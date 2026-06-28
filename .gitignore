@@ -1,0 +1,18 @@
+# Environment variables — NEVER commit these
+.env
+.env.local
+
+# Google credentials — NEVER commit this
+credentials/
+
+# Node modules
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+streamlit_app/__pycache__/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,27 @@
+{
+  "name": "mcp-enterprise-assistant",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.106.0",
+    "@googleapis/sheets": "^13.0.2",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@slack/web-api": "^7.17.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "googleapis": "^173.0.0",
+    "hubspot": "^0.0.3",
+    "node-fetch": "^3.3.2",
+    "pg": "^8.22.0",
+    "zod": "^4.4.3"
+  }
+}
