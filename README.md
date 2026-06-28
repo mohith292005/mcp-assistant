@@ -4,7 +4,7 @@
 
 ## 🚀 Live Demo
 
-**[Try it live → mcp-enterprise-assistant.streamlit.app](https://mcp-enterprise-assistant.streamlit.app/)**
+**[Try it live → mcp-enterprise-assistant.streamlit.app](https://mcp-assistant-gjwrt9ga2dntptnezhmakm.streamlit.app/)**
 
 ![Node.js](https://img.shields.io/badge/Node.js-24.x-339933?style=flat&logo=node.js&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat&logo=python&logoColor=white)
